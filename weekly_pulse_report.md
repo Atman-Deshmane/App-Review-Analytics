@@ -1,27 +1,25 @@
 ## Weekly App Review Pulse: Groww Leadership Briefing
-**Reporting Period:** 23 Nov 2026 to 06 Dec 2026
+**Reporting Period:** 01 Dec 2026 to 13 Dec 2026
 
 ### Executive Summary
-This reporting period highlights a significant user demand for expanded investment options beyond current offerings, as indicated by the overwhelming positive feedback on new asset classes. While User Experience & Features dominate discussions, a critical bug in the minor account registration process is a severe onboarding blocker that requires immediate attention.
+This reporting period highlights a continued strong user appreciation for Groww's **Investment Features**, with a significant positive shift observed following recent updates. Conversely, **Customer Support** and **App Performance** are areas of critical concern, with users expressing extreme dissatisfaction.
 
 ### 1. Top Themes & Strategic Insights
 
-*   **User Experience & Features (Impact Score: 943, Review Count: 230):** This remains the most impactful theme, driven by strong positive sentiment towards the app's overall usability and a clear desire for diversification. Users are actively requesting the addition of new investment avenues like gold, FDs, bonds, real estate, and crypto, indicating a strategic opportunity for Groww to broaden its appeal and capture a wider investor base.
+*   **Investment Features (Impact: 739, Reviews: 43):** This remains Groww's strongest suit, with users actively praising recent enhancements. The addition of new investment options, as suggested by users, is a clear positive indicator, and the team should prioritize further expansion in this domain to maintain market leadership.
 
-*   **Charges & Fees (Impact Score: 477, Review Count: 16):** Despite a lower review count, this theme carries a substantial impact score, primarily due to a highly negative user experience related to fund processing for US stocks. The extensive delay, lack of transparency, and perceived untruthful communication from customer care on fund transfers are significantly damaging user trust and brand perception.
+*   **User Interface (Impact: 661, Reviews: 91):** While the UI garners significant review volume, feedback indicates a decline in user experience. The removal of previously liked smart features and issues with app scaling on certain devices are causing user frustration. Addressing these UI concerns is crucial to prevent churn.
 
-*   **App Performance & Bugs (Impact Score: 295, Review Count: 25):** A critical bug is directly impacting the onboarding flow for minor accounts. The failure to launch the file picker for proof of DOB is a complete blocker for a significant user segment and requires urgent resolution to prevent lost potential customers.
+*   **Customer Support (Impact: 620, Reviews: 22):** This theme, despite a lower review count, presents the most urgent and severe issue. The feedback regarding US investing withdrawals and unresponsive support channels is exceptionally negative and has the potential for significant brand damage.
 
 ### 2. Voice of the Customer (Quotes)
 
-*   **Charges & Fees:** "The problem is not the app itself. It is the company. I added money to buy US stocks. The app said processing will take up to 3 days. Then they corrected it to 5 days. It has been 13 days since money was deducted from my bank account... The customer care also keeps lying about the timeline. I know there are issues with banks so I requested for specifics as to where my money is stuck. They don't have a workflow for that. Why are these amateurs allowed to operate in this space?" (379 votes) - *This quote encapsulates the severe frustration and loss of trust stemming from fund processing issues and communication failures.*
-
-*   **User Experience & Features:** "Best trading and investment app in India , period. Get rid of UPI and bill payments and add other investments options like gold, fd, bonds, real estate , crypto etc. Edit- 02 Dec 26. thanks for listening team groww. your app is now even more appealing. Bring fixed deposits, pooled real estate , bitcoin etfs etc also." (196 votes) - *This quote demonstrates the high satisfaction with the current app and a strong, vocal demand for product expansion.*
-
-*   **App Performance & Bugs:** "Bug blocking Minor Account registration: On the \"Proof of Minor's DOB\" screen inside the in-app Digio WebView, tapping \"Upload from files\" does nothing - the Android file picker never opens, with no permission prompt or error (even after manually granting Storage/Camera permissions and reloading). Submit still shows the required-file validation, so the WebView isn't launching the file chooser. Complete onboarding blocker - please fix." (53 votes) - *This quote highlights a critical, high-impact bug that is preventing new user acquisition.*
+*   **Customer Support:** "very bad experience with US investing. the time taken for getting the money back into your bank account is even worse than depositing. its been a month on placing the withdrawal request, still nothing received. no use of raising queries and tickets as no one responds. please don't use groww for US investing. it's a horrible app. no use of having the biggest client when u can't provide basic facilities in your app.. if i had an option to give zero stars, I would have given it." (319 votes)
+*   **Investment Features:** "Best trading and investment app in India , period. Get rid of UPI and bill payments and add other investments options like gold, fd, bonds, real estate , crypto etc. Edit- 02 Dec 26. thanks for listening team groww. your app is now even more appealing. Bring fixed deposits, pooled real estate , bitcoin etfs etc also." (376 votes)
+*   **User Interface:** "Earlier it was good because it has some smart features that I liked that were growth % of the stocks from which date you have added in your watchlist. but all the features have been removed. And groww app appearance size is not fitting in my mobile and I can't see the full details. adding family members features not showing brother and sister option too." (271 votes)
 
 ### 3. Recommended Actions
 
-*   **Prioritize and resolve the critical bug blocking minor account registration immediately.** This is a direct revenue and growth impediment.
-*   **Investigate and streamline the fund processing for US stocks, and proactively communicate transparent timelines and status updates to users.** Rebuild trust by addressing the core issues highlighted in the "Charges & Fees" theme.
-*   **Develop a roadmap for integrating the requested new investment options (gold, FDs, bonds, real estate, crypto ETFs) based on user demand.** This will be a key driver for user acquisition and retention.
+*   **Immediate Root Cause Analysis for US Investing Support:** Investigate the US investing withdrawal process and customer support response times with utmost urgency. Prioritize resolving these issues to mitigate further brand damage and user dissatisfaction.
+*   **UI/UX Audit and Reinstatement of Key Features:** Conduct a comprehensive audit of the UI, focusing on app scaling across devices and user feedback regarding removed smart features. Prioritize reinstating valuable functionalities and optimizing the display for all users.
+*   **Expand Investment Options Based on User Demand:** Continue to build on the success of "Investment Features" by actively exploring and prioritizing the integration of the requested investment avenues like fixed deposits, pooled real estate, and crypto ETFs.
